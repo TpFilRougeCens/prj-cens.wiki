@@ -9,7 +9,7 @@ Pre-requis :
 2. Open project
 3. CTRL+ALT+S -> "Project" -> "Project SDK" = "1.8_73"
 
-...
+La flemme de continuer pour le moment...
 
 
 ### Configuration serveur
