@@ -1,1 +1,1 @@
-Welcome to the prj-cens wiki!
+Base de connaissance pour le projet fil rouge sur IntelliJ
