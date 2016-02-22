@@ -21,8 +21,9 @@ La flemme de continuer pour le moment...
 5. Add Artifact : "Fix" -> "Add" -> "From module" -> "Web Develeopeement exploted" -> Select our module and rename it -> "OK"
 6. Start server (Warning Nvidia use port 9990 too)
 7. access : http://127.0.0.1:9990/console
-8. Menu "Deployement" -> "Add" -> "Upload a new deployment" --> Upload JDBC driver.jar (voir dossier "lib")
-9. Menu "Configuration" -> "SubSystems" -> "Datasource" -> "Non-XA" -> "Add"
+8. Add user admin on WildFly (see manager/console doc.)
+9. Menu "Deployement" -> "Add" -> "Upload a new deployment" --> Upload JDBC driver.jar (voir dossier "lib")
+10. Menu "Configuration" -> "SubSystems" -> "Datasource" -> "Non-XA" -> "Add"
 -> PostgreSQL Datasource<br>
 -> Name : cens<br>
    JNDI : java:/cens<br>
