@@ -4,5 +4,5 @@
 3. git push origin master
 
 ## Push process with IDEA
-1. Update your project from github : `CTRL`+`T` -> "Update type = commit" -> "ok"
+1. Update your project from github : `CTRL`+`T` -> "Update type = Branch default" -> "ok"
 2. Push your code : `CTRL`+`K` --> "commit and push"
